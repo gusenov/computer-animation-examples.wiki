@@ -1,0 +1,1 @@
+- [Mixamo](https://www.mixamo.com/#/) is a web-based service for 3D character animation, which uses machine learning methods to automate the animation process. 
