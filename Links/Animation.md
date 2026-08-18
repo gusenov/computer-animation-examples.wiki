@@ -1,3 +1,5 @@
+# misc.
+
 - [**Computer Animation. Algorithms and Techniques**](https://www.elsevier.com/books/computer-animation/parent/978-0-12-532000-9) by *Rick Parent* - 542 pages
 - [**The Art of Coding. The Language of Drawing, Graphics, and Animation**](https://www.routledge.com/The-Art-of-Coding-The-Language-of-Drawing-Graphics-and-Animation/al-Rifaie-Ursyn-Wyeld/p/book/9781138629646) by *Mohammad Majid al-Rifaie, Anna Ursyn, Theodor Wyeld* - 318 pages
 - [DTF / Microsoft опубликовала в открытом доступе исходный код 3D Movie Maker (1995)](https://dtf.ru/life/1185852-microsoft-opublikovala-v-otkrytom-dostupe-ishodnyy-kod-3d-movie-maker-ob-etom-poprosili-v-tvittere)
@@ -10,6 +12,9 @@
    - [Step-By-Step Guide To Procedurally Animating A Lizard](https://80.lv/articles/indie-dev-breaks-down-procedural-lizard-animation-in-ten-steps)
       - LinkedIn / [how to create a procedurally animated lizard in ten steps](https://www.linkedin.com/posts/80-lv_ue5-unrealengine5-3danimation-activity-7374787056650125312-wEjc/)
 - [How to do procedural 2D aim animation in GameMaker using only pixel art](https://www.linkedin.com/posts/hitmarker_how-to-do-procedural-2d-aim-animation-by-activity-7252355144812564483-Hm0N/)
+- YouTube
+   - [Jayanam](https://www.youtube.com/@JayAnAm)
+      - [Animation Tutorials](https://www.youtube.com/playlist?list=PLboXykqtm8dyYShl-0QykykxBlbUAdjM3)
 
 # History
 
